@@ -1,4 +1,4 @@
-# Parallel Programming – Proseminar 2
+# Parallel programing – Proseminar 2
 ---
 
 ## Exercise 1
@@ -18,9 +18,9 @@
 </p>
 
 Observable:
-- slow programm increases (up top 6 seconds) until 4 cores then decreases bei 3/4 and stagnates
-- medium programm increases constantly with a small jump between 4 and 5 cores (smaller increase than slow programm ending at 2 seconds)
-- fast programm decreases from 0.05 seconds until 0.014 seconds
+- slow program increases (up top 6 seconds) until 4 cores then decreases bei 3/4 and stagnates
+- medium program increases constantly with a small jump between 4 and 5 cores (smaller increase than slow program ending at 2 seconds)
+- fast program decreases from 0.05 seconds until 0.014 seconds
 
 Noticeable:
 - increase core 1-4 for slow:
@@ -57,3 +57,40 @@ Noticeable:
 - the faster the more stable
 - not much variance the data to beginn with if faster
 
+
+---
+
+## Exercise 2
+
+### How is the speedup of a parallel program defined?
+
+- ratio of t<sub>s</sub> (time the best sequential algorithm needs on one processor) to t<sub>p</sub> (time a parallel algorithm executed on p processors needs): S(p) := t<sub>s</sub>/t<sub>p</sub>
+
+### What is the formal definition of Amdahl's law and what relationship does it describe for parallel programs (explain in your own words)? Why/How is this significant?
+
+- Amdahl's law = $$S = \frac{1}{f + \frac{1 - f}{p}}$$
+- $f$: serial part of program, $p$ processors the program is executed on
+- speedup of a paralleliziable program is limited by the part of the program that has to be serial
+- siginficant to clarify: How much of a speed boost can we expect? Is it worth the effort?
+
+### Compute the theoretical speedup of a program that spends 10% of its time in unparallelizable, sequential regions for 6 cores and for a hypothetically unlimited number of cores.
+
+$$
+S(6) = \frac{1}{0.1 + \frac{0.9}{6}} = \frac{1}{0.25} = 4
+$$
+
+$$
+\lim_{p \to \infty} S(p) = \frac{1}{f} = \frac{1}{0.1} = 10
+$$
+
+### Compute the theoretical speedup of a program that spends 20\% of its time in unparallelizable, sequential regions for 6 cores and for a hypothetically unlimited number of cores.
+
+$$
+S(6) = \frac{1}{0.2 + \frac{0.8}{6}} = \frac{1}{\frac{1}{3}} = 3
+$$
+
+$$
+\lim_{p \to \infty} S(p) = \frac{1}{f} = \frac{1}{0.2} = 5
+$$
+
+- interesting: anti proportional for infinite cores
