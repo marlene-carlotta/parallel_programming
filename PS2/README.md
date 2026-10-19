@@ -6,7 +6,7 @@
 ### Create a table and figures that illustrate the measured data and study them. What effects can you observe?
 
 <p align="center">
-  <img src="Figure_NoFlag.png" alt="Comparison of slow.c medium. fast.c on multiple cores" width="800">
+  <img src="Figure_NoFlags.png" alt="Comparison of slow.c medium. fast.c on multiple cores" width="800">
   <br>
   <em>Figure 1: Comparison of slow.c, medium.c, and fast.c execution times across multiple cores.</em>
 </p>
