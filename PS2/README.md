@@ -40,6 +40,10 @@ Noticeable:
 - work is distributed to the cores and reassembled later
 - results in more cores = faster
 
+### See if you can reduce the execution times even further by trying out different compiler flags (optimization flags).
+
+- Of2: speed optimization: code reordering, loop unrolling...
+- Ofast: fast math, rearranging/simplifying expressions 
 ### How stable are the measurements when running the experiments multiple times?
 
 <p align="center">
@@ -94,3 +98,37 @@ $$
 $$
 
 - interesting: anti proportional for infinite cores
+
+### Given an algorithm of time complexity O(n^3). How large (in %) can the unparallelizable, sequential region be at most, such that a speedup of 10 can be achieved using 64 cores?
+
+# Berechnung des maximalen sequenziellen Anteils
+
+$$
+S(p) = \frac{1}{f + \frac{1 - f}{p}}
+$$
+
+$$
+10 = \frac{1}{f + \frac{1 - f}{64}}
+$$
+
+$$
+f + \frac{1 - f}{64} = \frac{1}{10} = 0,1
+$$
+
+$$
+64f + 1 - f = 6,4
+$$
+
+$$
+63f = 5,4
+$$
+
+$$
+f = \frac{5,4}{63} = \frac{3}{35} \approx 0,08571
+$$
+
+$$
+f \approx 8,57\,\%
+$$
+
+- amdahl's law doesn't take time complexity into account, sequential part is given as a percentage
