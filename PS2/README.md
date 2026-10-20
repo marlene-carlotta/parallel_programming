@@ -59,7 +59,7 @@ Noticeable:
 </p>
 
 - the faster the more stable
-- not much variance the data to beginn with if faster
+- not much variance in data to beginn with if faster
 
 
 ---
@@ -101,8 +101,6 @@ $$
 
 ### Given an algorithm of time complexity O(n^3). How large (in %) can the unparallelizable, sequential region be at most, such that a speedup of 10 can be achieved using 64 cores?
 
-# Berechnung des maximalen sequenziellen Anteils
-
 $$
 S(p) = \frac{1}{f + \frac{1 - f}{p}}
 $$
@@ -112,23 +110,47 @@ $$
 $$
 
 $$
-f + \frac{1 - f}{64} = \frac{1}{10} = 0,1
+\frac{1}{10} = f + \frac{1 - f}{64}
 $$
 
 $$
-64f + 1 - f = 6,4
+0{,}1 = f + \frac{1 - f}{64}
 $$
 
 $$
-63f = 5,4
+0{,}1 = f + \frac{1}{64} - \frac{f}{64}
 $$
 
 $$
-f = \frac{5,4}{63} = \frac{3}{35} \approx 0,08571
+0{,}1 = \frac{63}{64}f + \frac{1}{64}
 $$
 
 $$
-f \approx 8,57\,\%
+0{,}1 - \frac{1}{64} = \frac{63}{64}f
+$$
+
+$$
+\frac{6{,}4}{64} - \frac{1}{64} = \frac{63}{64}f
+$$
+
+$$
+\frac{5{,}4}{64} = \frac{63}{64}f
+$$
+
+$$
+5{,}4 = 63f
+$$
+
+$$
+\frac{5{,}4}{63} = f
+$$
+
+$$
+0{,}08571 \approx f
+$$
+
+$$
+8{,}57\,\% \approx f
 $$
 
 - amdahl's law doesn't take time complexity into account, sequential part is given as a percentage
