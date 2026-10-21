@@ -130,7 +130,7 @@ $$
 $$
 
 $$
-f \approx 0.0857 = 8,57%
+f \approx 0.0857 = 8,57 %
 $$
 
 - amdahl's law doesn't take time complexity into account, sequential part is given as a percentage
