@@ -23,22 +23,22 @@
 - fast program decreases from 0.05 seconds until 0.014 seconds
 
 #### Noticeable:
-- increase core 1-4 for slow:
+- increase core 1-4 for **slow**:
   - works with "critical" so every process has to wait until the other one is ready to start
   - the more cores the more overhead for handover?
-- decrease at 5 cores for slow:
+- decrease at 5 cores for **slow**:
   - reason is 4 physical cores and 4 logical cores but why?
   - maybe when all the physical cores spam for unlock question it is more computaional workload than when the logical cores join because the ones in the same core are stealing computaional power from each other so less unlock questions? (gemini)
 
 
-- constant increase of medium:
-- the work is distrbuted but (with atomic) a specific storage space can only be accessed to one at a time
-- why increase? -> more locking and unlocking overhead of the storage space with more cores
+- constant increase of **medium**:
+  - the work is distrbuted but (with atomic) a specific storage space can only be accessed to one at a time
+  - why increase? -> more locking and unlocking overhead of the storage space with more cores
 
 
-- small decrease for fast (very fast from the beginning):
-- work is distributed to the cores and reassembled later
-- results in more cores = faster
+- small decrease for **fast** (very fast from the beginning):
+  - work is distributed to the cores and reassembled later
+  - results in more cores = faster
 
 ### See if you can reduce the execution times even further by trying out different compiler flags (optimization flags).
 
