@@ -10,7 +10,7 @@
 // Default size of image
 #define X 1280
 #define Y 720
-#define MAX_ITER 100
+#define MAX_ITER 10000
 
 void calc_mandelbrot(uint8_t image[Y][X]) {
 	for(int py = 0; py < Y; py++)
