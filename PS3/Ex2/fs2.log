@@ -1,0 +1,34 @@
+false sharing 2 with 1 processor
+Total sum: 600000000
+Time taken: 0.206361 seconds
+
+ Performance counter stats for './false_sharing_2 100000000':
+
+               714      LLC-load-misses:u                                           
+                60      LLC-store-misses:u                                          
+            10,830      L1-dcache-load-misses:u                                     
+               988      L1-dcache-store-misses:u                                    
+
+       0.222485081 seconds time elapsed
+
+       1.229736000 seconds user
+       0.004920000 seconds sys
+
+
+false sharing 2 with 2 processors
+Total sum: 600000000
+Time taken: 0.206901 seconds
+
+ Performance counter stats for './false_sharing_2 100000000':
+
+               877      LLC-load-misses:u                                           
+                79      LLC-store-misses:u                                          
+            10,906      L1-dcache-load-misses:u                                     
+               955      L1-dcache-store-misses:u                                    
+
+       0.215280142 seconds time elapsed
+
+       1.233897000 seconds user
+       0.000993000 seconds sys
+
+

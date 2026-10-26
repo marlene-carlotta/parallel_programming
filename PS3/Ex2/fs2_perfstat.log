@@ -1,0 +1,48 @@
+false sharing 2 with 1 processor
+Total sum: 600000000
+Time taken: 0.211006 seconds
+
+ Performance counter stats for './false_sharing_2 100000000':
+
+          1,251.93 msec task-clock:u              #    5.697 CPUs utilized          
+                 0      context-switches:u        #    0.000 /sec                   
+                 0      cpu-migrations:u          #    0.000 /sec                   
+                81      page-faults:u             #   64.700 /sec                   
+     3,631,408,680      cycles:u                  #    2.901 GHz                      (83.46%)
+     2,447,936,532      stalled-cycles-frontend:u #   67.41% frontend cycles idle     (83.42%)
+       408,532,640      stalled-cycles-backend:u  #   11.25% backend cycles idle      (66.41%)
+     2,396,952,178      instructions:u            #    0.66  insn per cycle         
+                                                  #    1.02  stalled cycles per insn  (83.23%)
+       599,465,239      branches:u                #  478.831 M/sec                    (83.27%)
+             7,100      branch-misses:u           #    0.00% of all branches          (83.46%)
+
+       0.219765183 seconds time elapsed
+
+       1.239586000 seconds user
+       0.001976000 seconds sys
+
+
+false sharing 2 with 2 processors
+Total sum: 600000000
+Time taken: 0.208809 seconds
+
+ Performance counter stats for './false_sharing_2 100000000':
+
+          1,245.88 msec task-clock:u              #    5.695 CPUs utilized          
+                 0      context-switches:u        #    0.000 /sec                   
+                 0      cpu-migrations:u          #    0.000 /sec                   
+                80      page-faults:u             #   64.212 /sec                   
+     3,617,327,114      cycles:u                  #    2.903 GHz                      (83.08%)
+     2,429,511,416      stalled-cycles-frontend:u #   67.16% frontend cycles idle     (83.15%)
+       363,876,099      stalled-cycles-backend:u  #   10.06% backend cycles idle      (66.62%)
+     2,397,383,479      instructions:u            #    0.66  insn per cycle         
+                                                  #    1.01  stalled cycles per insn  (83.47%)
+       600,056,066      branches:u                #  481.633 M/sec                    (83.55%)
+             7,714      branch-misses:u           #    0.00% of all branches          (83.59%)
+
+       0.218749323 seconds time elapsed
+
+       1.233355000 seconds user
+       0.002003000 seconds sys
+
+
