@@ -130,3 +130,6 @@ Matrix completely computed.
  - shows second code has way less cache misses than first one
 
 - the theoretical findings can be validated as code 2 performed better in all metrics than code 1 (time, cache misses, number of instructions)
+
+---
+Disclaimer: The result-finding was supported by Gemini 3.8 flash
