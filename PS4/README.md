@@ -129,4 +129,4 @@ Matrix completely computed.
  - ~2 times as much LCC load misses and ~1500 times as much store misses for code 1
  - shows second code has way less cache misses than first one
 
-- the theoretical findings can be validatet as code 2 performed better in all metrics than code 1 (time, cache misses, number of instructions)
+- the theoretical findings can be validated as code 2 performed better in all metrics than code 1 (time, cache misses, number of instructions)
