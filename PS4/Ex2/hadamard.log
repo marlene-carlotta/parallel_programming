@@ -1,0 +1,32 @@
+--- Version 1: Col-Major (Dimension: 2000x2000) ---
+Matrix completely computed.
+
+ Performance counter stats for './hadamard_1 2000':
+
+         1,008,545      LLC-load-misses:u                                           
+           471,836      LLC-store-misses:u                                          
+
+       0.064403158 seconds time elapsed
+
+       0.045203000 seconds user
+       0.018653000 seconds sys
+
+
+0.06user 0.02system 0:00.11elapsed 78%CPU (0avgtext+0avgdata 95468maxresident)k
+0inputs+0outputs (0major+3178minor)pagefaults 0swaps
+--- Version 1: Row-Major (Dimension: 2000x2000) ---
+Matrix completely computed.
+
+ Performance counter stats for './hadamard_2 2000':
+
+           608,923      LLC-load-misses:u                                           
+               306      LLC-store-misses:u                                          
+
+       0.035247733 seconds time elapsed
+
+       0.016352000 seconds user
+       0.018470000 seconds sys
+
+
+0.03user 0.02system 0:00.06elapsed 98%CPU (0avgtext+0avgdata 95404maxresident)k
+0inputs+0outputs (0major+3179minor)pagefaults 0swaps
