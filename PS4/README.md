@@ -46,16 +46,17 @@
 	- one matrix has $n*x$ numbers -> $2n^2$ for both matrices
 
 ***Code 1***	
-- **Logic:** because the first loop is through y the next computation always need a different cache line -> every number is a miss
+- **Logic:** because the first for-loop is through y the next computation always need a different cache line -> every number is a miss
 - **Formular:** $2n^2$
 
 ***Code 2***	
 - **Logic:** because the first loop is through x the computation needs always the next number in the same cache line for the next computation
+  - cache hits are only restricted by the number that fits into one cache line
 - **Formular:** $\frac{\text{total numbers}}{\text{numbers per cache line}}$
 - **Formular:** $\frac{2n^2}{\frac{s}{4}} = \frac{8n^2}{s}$
 
 ### Use the two snippets to implement two versions of the Hadamard product.
-- see hadamard_1.c, hadamard_2.c
+- see Ex2/hadamard_1.c, Ex2/hadamard_2.c
 
 ### Log into the LCC3 cluster and analyze the cache behavior of the implementations using cachegrind and perf. Can you validate your theoretical findings? Compare the results of both tools.
 
