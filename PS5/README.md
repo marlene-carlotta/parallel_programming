@@ -80,7 +80,7 @@ for (i=1; i<N; i++) {
 ```
 - **Problem**: for loop is parallelized, but a[i-1] (from last loop) is accessed which is probably not already computed
 
-- **Solution 1**: divied for loop into two loops
+- **Solution 1**: divide for loop into two loops
 	- advantage: clean code
 	- disatvantage: 2 for loops
 ```c
@@ -102,11 +102,16 @@ a[0] = 0;
 	- disadvantage: hard to see what b[i] is computing
 
 given:
-$$a[i] = 2 \cdot i \cdot (i - 1)$$
-$$a[i-1] = 2 \cdot (i - 1) \cdot ((i - 1) - 1) = 2 \cdot (i - 1) \cdot (i - 2)$$
+```math
+a[i] = 2 \cdot i \cdot (i - 1)
+```
+
+```math
+a[i-1] = 2 \cdot (i - 1) \cdot ((i - 1) - 1) = 2 \cdot (i - 1) \cdot (i - 2)
+```
 
 computing:
-$$
+```math
 \begin{aligned}
 b[i] &= 2 \cdot i \cdot (i - 1) - 2 \cdot (i - 1) \cdot (i - 2) \\
      &= 2(i - 1) \cdot \Big( i - (i - 2) \Big) \\
@@ -114,7 +119,7 @@ b[i] &= 2 \cdot i \cdot (i - 1) - 2 \cdot (i - 1) \cdot (i - 2) \\
      &= 2(i - 1) \cdot 2 \\
      &= \mathbf{4(i - 1)}
 \end{aligned}
-$$
+```
 
 ```c
 a[0] = 0;
@@ -211,15 +216,15 @@ for (i=0; i<N; i++) {
 
 - **Solution 1**: #pragma omp critical
 	- advantages: locks the computation so only one thread can compute the sum in parallel
-	- disatvantages: parallelization has no use
+	- disadvantages: parallelization has no use
 
 - **Solution 2**: #pragma omp atomic
 	- advantages: hardware lock of the operation
-	- disatvantages: parallelization is not totally usefull
+	- disadvantages: parallelization is not totally usefull
 
 - **Solution 2**: reduction
 	- advantages: every thread has own copy of sum which ist summed at the and when + is parameter of reduction
-	- disatvantages: only for some operators possible
+	- disadvantages: only for some operators possible
 ```c
 sum = 0; 
 #pragma omp parallel for reduction(+:sum)
