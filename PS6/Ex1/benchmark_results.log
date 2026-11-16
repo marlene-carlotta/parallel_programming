@@ -1,0 +1,4 @@
+start reduction
+  -> reduction (8 Threads) | Pi: 3.141586 | Zeit: 263.5140 s
+  -> reduction (12 Threads) | Pi: 3.141530 | Zeit: 258.3909 s
+benchmark finished

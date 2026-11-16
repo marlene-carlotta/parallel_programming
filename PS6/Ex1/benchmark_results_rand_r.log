@@ -1,0 +1,17 @@
+start serial
+start critical_rand_r
+  -> critical_rand_r (1 Threads) | Pi: 3.141568 | Zeit: 16.4244 s
+  -> critical_rand_r (4 Threads) | Pi: 3.141565 | Zeit: 94.4965 s
+  -> critical_rand_r (8 Threads) | Pi: 3.141566 | Zeit: 148.6377 s
+  -> critical_rand_r (12 Threads) | Pi: 3.141607 | Zeit: 179.7215 s
+start atomic_rand_r
+  -> atomic_rand_r (1 Threads) | Pi: 3.141593 | Zeit: 14.0515 s
+  -> atomic_rand_r (4 Threads) | Pi: 3.141567 | Zeit: 11.8904 s
+  -> atomic_rand_r (8 Threads) | Pi: 3.141584 | Zeit: 22.9670 s
+  -> atomic_rand_r (12 Threads) | Pi: 3.141581 | Zeit: 22.7191 s
+start reduction_rand_r
+  -> reduction_rand_r (1 Threads) | Pi: 3.141591 | Zeit: 10.3693 s
+  -> reduction_rand_r (4 Threads) | Pi: 3.141569 | Zeit: 2.6938 s
+  -> reduction_rand_r (8 Threads) | Pi: 3.141591 | Zeit: 1.3530 s
+  -> reduction_rand_r (12 Threads) | Pi: 3.141585 | Zeit: 0.9008 s
+benchmark finished
