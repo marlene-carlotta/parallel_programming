@@ -17,11 +17,11 @@
 
 - All of the *parallel versions* take much! longer (even for one thread) than the *sequential* version
 	- apparently the normal rand function includes a global variable with a mutex so only one thread can use it per time -> its not working in parallel
-
+\
 - *critical* is the slowest version (average ~11.0 times slower than serial)
 - *atomic* less slow (average ~10.0 times slower than serial)
 - *reduction* less slow (average ~9.1 times slower than serial)
-
+\
 - *cricital* includes a mutex for the count varable so only one thread can access it per time
 - *atomic* uses a hardware lock which is faster than the mutex
 - *reduction* lets every thread have its own count variable and only sums it at the end -> no locks every thread can fill count in parallel
