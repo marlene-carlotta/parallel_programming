@@ -1,0 +1,17 @@
+scheduler,threads,time_seconds
+static,1,17.641516
+static,4,7.498117
+static,8,4.566593
+static,12,3.188425
+dynamic,1,17.678405
+dynamic,4,4.598859
+dynamic,8,2.285341
+dynamic,12,1.534310
+guided,1,17.680069
+guided,4,5.473676
+guided,8,2.793579
+guided,12,1.856574
+auto,1,17.721481
+auto,4,4.613617
+auto,8,2.306060
+auto,12,1.552533

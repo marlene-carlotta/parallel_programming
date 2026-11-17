@@ -1,0 +1,17 @@
+  -> static (1 Threads) | Zeit: 17.641516 s
+  -> static (4 Threads) | Zeit: 7.498117 s
+  -> static (8 Threads) | Zeit: 4.566593 s
+  -> static (12 Threads) | Zeit: 3.188425 s
+  -> dynamic (1 Threads) | Zeit: 17.678405 s
+  -> dynamic (4 Threads) | Zeit: 4.598859 s
+  -> dynamic (8 Threads) | Zeit: 2.285341 s
+  -> dynamic (12 Threads) | Zeit: 1.534310 s
+  -> guided (1 Threads) | Zeit: 17.680069 s
+  -> guided (4 Threads) | Zeit: 5.473676 s
+  -> guided (8 Threads) | Zeit: 2.793579 s
+  -> guided (12 Threads) | Zeit: 1.856574 s
+  -> auto (1 Threads) | Zeit: 17.721481 s
+  -> auto (4 Threads) | Zeit: 4.613617 s
+  -> auto (8 Threads) | Zeit: 2.306060 s
+  -> auto (12 Threads) | Zeit: 1.552533 s
+benchmark finished
