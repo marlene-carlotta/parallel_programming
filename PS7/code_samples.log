@@ -1,0 +1,31 @@
+ ======== With 1 thread ======== 
+Code snippet a: 0.054587 seconds
+Code snippet a with omp: 0.048419 seconds
+Code snippet b: 0.079586 seconds
+Code snippet b with omp: 0.087482 seconds
+Code snippet c: 0.063975 seconds
+Code snippet c with omp: 0.041682 seconds
+
+ ======== With 4 thread ======== 
+Code snippet a: 0.054331 seconds
+Code snippet a with omp: 0.013021 seconds
+Code snippet b: 0.079752 seconds
+Code snippet b with omp: 0.023067 seconds
+Code snippet c: 0.064236 seconds
+Code snippet c with omp: 0.011059 seconds
+
+ ======== With 8 thread ======== 
+Code snippet a: 0.054272 seconds
+Code snippet a with omp: 0.015221 seconds
+Code snippet b: 0.080804 seconds
+Code snippet b with omp: 0.014890 seconds
+Code snippet c: 0.064887 seconds
+Code snippet c with omp: 0.006964 seconds
+
+ ======== With 12 threads ======== 
+Code snippet a: 0.054388 seconds
+Code snippet a with omp: 0.006515 seconds
+Code snippet b: 0.080529 seconds
+Code snippet b with omp: 0.012321 seconds
+Code snippet c: 0.064926 seconds
+Code snippet c with omp: 0.005988 seconds
