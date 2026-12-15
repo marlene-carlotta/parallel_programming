@@ -1,0 +1,5 @@
+  -> Size: 1000 | Time: 0.336949 s | Verification: True
+  -> Size: 10000 | Time: 3.868478 s | Verification: True
+  -> Size: 100000 | Time: 55.999657 s | Verification: True
+  -> Size: 2048 | Time: 0.676732 s | Verification: True
+benchmark finished
